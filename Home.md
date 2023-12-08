@@ -18,7 +18,7 @@ Tapping this will navigate you to the web interface at [f.loopy.land](https://f.
 
 Tap the "Connect" button on the page.
 
-You'll get another Chrome dialog letting you choose which device to pair to:
+You'll get a browser dialog letting you choose which device to pair to:
 
 <img src="https://github.com/partlyhuman/loopycart/blob/9e9628893dd13fb86f71c07a373341a271921f77/docs/wants-to-connect.png" width="300">
 
