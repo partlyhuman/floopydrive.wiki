@@ -26,7 +26,7 @@ Select the "Floopy Drive" and tap "Connect." Your Floopy Drive is now paired and
 
 ## After Initial Pairing
 
-Chrome will remember your pairing, so in the future, all you have to do is plug in the Floopy Drive and tap the "Floopy Drive detected" notification.
+Chrome or Edge will remember your pairing, so in the future, all you have to do is plug in the Floopy Drive and tap the "Floopy Drive detected" notification.
 
 ## Disconnecting
 
