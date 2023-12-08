@@ -62,7 +62,7 @@ You can use the Advanced section of f.loopy.land to import and export saves to y
 
 f.loopy.land will alert you if a newer version of firmware is available. To upgrade:
 
-* Grab the latest firmware by tapping the link ([pico.ino.uf2](https://github.com/partlyhuman/loopycart/raw/main/flash-programmer/pico/build/rp2040.rp2040.waveshare_rp2040_zero/pico.ino.uf2)
+* Grab the latest firmware by tapping the link ([pico.ino.uf2](https://github.com/partlyhuman/loopycart/raw/main/flash-programmer/pico/build/rp2040.rp2040.waveshare_rp2040_zero/pico.ino.uf2))
 
 * Insert a pin/paperclip into the hole in the rear of the cart. You should feel a tactile button at the bottom of it
 * Plug the Floopy Drive in while the button is held down
