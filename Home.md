@@ -54,7 +54,7 @@ The preferred ROM set for the Floopy Drive is called "CASIO LOOPY ROMS COMPLETE 
 
 ## Saves
 
-Saves are tested to be compatible with [Loopy My Seal Emulator](https://github.com/PSI-Rockin/LoopyMSE) and MAME since 0.260. You can use the Advanced section of f.loopy.land to import and export saves to your Floopy Drive.
+You can use the Advanced section of f.loopy.land to import and export saves to your Floopy Drive. Saves are tested to be compatible with [Loopy My Seal Emulator](https://github.com/PSI-Rockin/LoopyMSE) and MAME since 0.260. 
 
 
 
