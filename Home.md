@@ -23,22 +23,6 @@ You'll get another Chrome dialog letting you choose which device to pair to:
 
 Select the "Floopy Drive" and tap "Connect." Your Floopy Drive is now paired and ready to go!
 
-## Windows Users
-
-Unfortunately, the default drivers on Windows aren't suitable for WebUSB. If you don't see the notification above when plugging in the Floopy Drive with Chrome already open, try updating the drivers:
-
-Please download the latest [Zadig](https://zadig.akeo.ie/).
-
-Connect the Floopy Drive and run Zadig.
-
-![Zadig](https://github.com/partlyhuman/loopycart/blob/main/docs/zadig.png)
-
-Click "Options > List All Devices" and the device selection pulldown should have a few options. Click the "Floopy Drive" in this list to select the Floopy Drive.
-
-By default, Zadig should show options to update the driver (most likely *from* "libusb0") *to* "WinUSB". This default is exactly what you want, no twiddling required. With "WinUSB" selected on the right side, tap "Replace Driver." Be patient, installation can take up to a minute.
-
-Once it's done running, Chrome will detect the Floopy Drive right away, no need to unplug the device.
-
 ## After Initial Pairing
 
 Chrome will remember your pairing, so in the future, all you have to do is plug in the Floopy Drive and tap the "Floopy Drive detected" notification.
