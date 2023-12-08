@@ -9,9 +9,10 @@ You'll need:
 * A USB-C cable (C-to-C or A-to-C, whatever works with your computer)
 * Chrome, Edge, or another browser that [supports WebUSB](https://caniuse.com/webusb)
 
-Plug the Floopy Drive into a free port on your computer. If Chrome is running, you should get a notification that says "Floopy Drive detected." 
+Plug the Floopy Drive into a free port on your computer. If Chrome or Edge is running, you should get a notification that says "Floopy Drive detected." 
 
-![Notification](https://github.com/partlyhuman/loopycart/blob/main/docs/notification.png)
+![Chrome](https://github.com/partlyhuman/loopycart/blob/main/docs/notification.png)
+![Edge](https://github.com/partlyhuman/loopycart/blob/main/docs/notification-edge.png)
 
 Tapping this will navigate you to the web interface at [f.loopy.land](https://f.loopy.land). 
 
