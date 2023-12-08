@@ -11,8 +11,8 @@ You'll need:
 
 Plug the Floopy Drive into a free port on your computer. If Chrome or Edge is running, you should get a notification that says "Floopy Drive detected." 
 
-![Chrome](https://github.com/partlyhuman/loopycart/blob/main/docs/notification.png)
-![Edge](https://github.com/partlyhuman/loopycart/blob/main/docs/notification-edge.png)
+![Chrome](https://github.com/partlyhuman/loopycart/blob/9e9628893dd13fb86f71c07a373341a271921f77/docs/notification.png)
+![Edge](https://github.com/partlyhuman/loopycart/blob/9e9628893dd13fb86f71c07a373341a271921f77/docs/notification-edge.png)
 
 Tapping this will navigate you to the web interface at [f.loopy.land](https://f.loopy.land). 
 
@@ -20,7 +20,7 @@ Tap the "Connect" button on the page.
 
 You'll get another Chrome dialog letting you choose which device to pair to:
 
-![f.loopy.land wants to connect](https://github.com/partlyhuman/loopycart/blob/main/docs/wants-to-connect.png)
+![f.loopy.land wants to connect](https://github.com/partlyhuman/loopycart/blob/9e9628893dd13fb86f71c07a373341a271921f77/docs/wants-to-connect.png)
 
 Select the "Floopy Drive" and tap "Connect." Your Floopy Drive is now paired and ready to go!
 
