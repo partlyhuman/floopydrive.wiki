@@ -54,7 +54,7 @@ The preferred ROM set for the Floopy Drive is called "CASIO LOOPY ROMS COMPLETE 
 
 ## Saves
 
-Saves are tested to be compatible with [Loopy My Seal Emulator](https://github.com/PSI-Rockin/LoopyMSE) and MAME.
+Saves are tested to be compatible with [Loopy My Seal Emulator](https://github.com/PSI-Rockin/LoopyMSE) and MAME since 0.260.
 
 
 
