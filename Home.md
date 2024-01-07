@@ -75,6 +75,8 @@ f.loopy.land will alert you if a newer version of firmware is available. To upgr
 
 An advanced mode is available on the Floopy Land flasher. Check Advanced to use this interface. 
 
+## Background
+
 An understanding of the Floopy Drive's internals will help. The Floopy Drive has:
 
 * Flash - this stores the game / ROM. There are 4MB available.
@@ -98,13 +100,13 @@ An understanding of the Floopy Drive's internals will help. The Floopy Drive has
 * SRAM / Choose File - either choose a Loopy save file here, or drag and drop a save onto it. See below for more on Saves. Writing will begin as soon as you choose a file.
 * DEVICE / Set Nickname - add your name to personalize your Floopy Drive just like PC Collection! The device name will be updated the next time you plug it in.
 
-## Typical Operation
+## Manual Operation
 
 Say you want to change the game on your Floopy Drive from OldGame to NewGame. The typical steps would be:
 
-1. Erase 2MB (assuming NewGame is 2MB) or Full Erase (if NewGame is 3MB)
-2. ROM / Choose File and select NewGame.bin
-3. SRAM / Restore if you've played it before on the Floopy Drive
+1. SRAM / Backup — backup the current OldGame save from SRAM to the Pico filesystem
+1. Erase 2MB (assuming NewGame is 2MB) or Full Erase (if NewGame is 3MB) — flash *must* be erased before writing
+1. ROM / Choose File and select NewGame.bin — this begins the flashing process
+1. SRAM / Restore — restores the NewGame save you had previously, or, if you've never played NewGame, initializes SRAM
 
-Note that you don't need to backup the SRAM manually since that's done every time you plug in the Floopy Drive.
-
+This is similar to the steps done by the simple flashing mode.
