@@ -32,13 +32,6 @@ Chrome or Edge will remember your pairing, so in the future, all you have to do 
 
 It should be perfectly safe to pull out the USB after you are done using the Floopy Drive. As long as it's idle, you don't have to close the browser window or hit the disconnect button, but you certainly can.
 
-## Battery
-
-The Floopy Drive uses a CR2032 battery to keep your saves alive. If you are losing saves, please open the Floopy Drive and replace the battery.
-
-(No data are available yet regarding the lifespan of the battery.)
-
-
 
 # Using the Floopy Drive
 
@@ -56,7 +49,13 @@ The preferred ROM set for the Floopy Drive is called "CASIO LOOPY ROMS COMPLETE 
 
 You can use the Advanced section of f.loopy.land to import and export saves to your Floopy Drive. Saves are tested to be compatible with [Loopy My Seal Emulator](https://github.com/PSI-Rockin/LoopyMSE) and MAME since 0.260. 
 
+## Replacing the Battery
 
+The Floopy Drive uses battery backup for your saves. Eventually (hopefully after several years) the battery will require replacing. To replace the save battery, you'll need a common CR2032 coin cell. Open the Floopy Drive by removing the four screws. Locate the battery bracket on the back. Carefully push out the spent battery. Don't use a sharp implement, and slide the battery out towards the top of the bracket without subjecting the bracket to any perpendicular, prying force.
+
+Slide the new battery in, + side facing out as indicated on the battery bracket, using the same precautions above.
+
+Now connect to the Floopy Drive, and use the Advanced menu to "SRAM > Restore". This will restore the most recent backup of your save on the Floopy Drive's onboard storage, if one exists.
 
 # Updating Firmware
 
