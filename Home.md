@@ -68,42 +68,55 @@ f.loopy.land will alert you if a newer version of firmware is available. To upgr
 
 * Grab the latest firmware by tapping the link ([pico.ino.uf2](https://github.com/partlyhuman/loopycart/raw/main/flash-programmer/pico/build/rp2040.rp2040.waveshare_rp2040_zero/pico.ino.uf2))
 
-* Insert a pin/paperclip into the hole in the rear of the cart. You should feel a tactile button at the bottom of it
-* Plug the Floopy Drive in while the button is held down
-* If done properly, a USB drive called "RPI-RP2" will appear
-* Copy the downloaded `pico.ino.uf2` file to the drive
+* With the Floopy Drive unplugged, insert a pin/paperclip into the hole in the rear of the cart. You should feel a tactile button depress with a click.
+* Plug the Floopy Drive in while continuing to hold this button down.
+* If done properly, a USB drive called "RPI-RP2" will appear.
+* Copy the downloaded `pico.ino.uf2` file to the drive.
 * That's all! The Floopy Drive will automatically reboot and reconnect.
 
+## Troubleshooting
 
+* If you can't find the button: try a longer pin, or open the Floopy Drive and use the BOOT button manually.
+* You need to be holding down the button at the moment of plugging in the Floopy Drive. Then you can release it.
+* This requires some manual dexterity and two hands. For an alternative that requires no tool (other than screwdriver) and one hand: open the Floopy Drive, plug it in normally, hold down the BOOT button while pressing the neighbouring RESET button.
+* If you don't see the "RPI-RP2" drive appear, unplug your drive and try again.
 
 # Advanced Mode
 
-An advanced mode is available on the Floopy Land flasher. Check Advanced to use this interface. 
+An advanced mode is available on the Floopy Land flasher. Click "Advanced" to reveal this interface.
 
 ## Background
 
-An understanding of the Floopy Drive's internals will help. The Floopy Drive has:
+An understanding of the Floopy Drive's internals will help understand your options. The Floopy Drive has:
 
 * Flash - this stores the game / ROM. There are 4MB available.
   * It *must* be erased between writes.
   * You can erase the first 2MB, or all 4 MB. So if you're flashing a 2MB game, you don't really need to erase all 4MB.
-* SRAM - this stores save games. There are 128KB available. It can be overwritten without erasing.
-  * It's a good idea to erase the SRAM when flashing a new game. A few games might get confused if the contents of SRAM are not what it expect.
-* The Pico filesystem - the RP2040 has onboard flash that can be used to backup and restore your saves when swapping between games
+* SRAM - this stores save games. There are 128KB available.
+  * It can be overwritten without erasing.
+  * However, it's a good idea to erase the SRAM when flashing a new game. Some games get confused if the contents of SRAM are not what it expect.
+* RP2040 Flash - the Flash storage onboard the RP2040 dev board is partitioned so that 1MB is reserved for the firmware, and 1MB is reserved for save backups.
+  * This is used like a file system, each save has its own file backed up here.
+  * Its contents, and free space, are logged when using the Inspect tool.
 
-## Functions
+## Advanced Functions
 
-* Inspect - dumps a bunch of very useful information to the log, including excerpts of the RAM and ROM
-* ROM / Dump - dumps the entire ROM for verification purposes
-* ROM / Erase 2MB - erases the first 2MB of the flash storage. Use this before flashing a 2MB game.
-* ROM / Full Erase - erases the first 2MB, then the second 2MB of the flash storage. Use this before flashing a 3MB game.
-* ROM / Choose File - either choose a Loopy ROM here, or drag and drop a ROM onto it. See below for more on ROMs. Flashing will begin as soon as you choose a file.
-* SRAM / Download - dumps the contents of SRAM, or in other words, downloads your save. Useful for copying saves between carts and/or emulators!
-* SRAM / Format - clears every byte of the SRAM. Do this if this is the first time you're playing a game. Not necessary if you're going to be restoring or uploading a save.
-* SRAM / Backup - backs up the current game's save file to the Pico flash. Again this is stored on your cart. Do this *before* switching from your existing game to a new game.
-* SRAM / Restore - if it can find a backed up save for the current game, loads it from the Pico flash. Do this *after* switching to a new game that you've previously played on your Floopy Drive.
-* SRAM / Choose File - either choose a Loopy save file here, or drag and drop a save onto it. See below for more on Saves. Writing will begin as soon as you choose a file.
-* DEVICE / Set Nickname - add your name to personalize your Floopy Drive just like PC Collection! The device name will be updated the next time you plug it in.
+### ROM
+* Program - choose a Loopy ROM here. Flashing will begin as soon as you choose a file. (Remember Flash MUST be erased before programming).
+* Inspect - dumps a bunch of very useful information to the log, excerpts the RAM and ROM, analyzes the header of the game, looks it up in a database of known games, shows contents and stats of the filesystem.
+* Erase 2MB - erases the first 2MB of the flash storage. Use this before flashing a 2MB game.
+* Full Erase - erases the first 2MB, then the second 2MB of the flash storage. Use this before flashing a 3MB game.
+* Dump - dumps the entire ROM for verification purposes.
+
+### SRAM
+* Program - choose a Loopy save file here. Writing will begin as soon as you choose a file. Use to transfer saves between Floopy and emulators, cart dumpers, save trainers, etc.
+* Download - dumps the contents of SRAM, or in other words, downloads your save.  Use to transfer saves between Floopy and emulators, cart dumpers, save trainers, etc.
+* Erase - clears every byte of the SRAM. Do this if this is the first time you're playing a game. Not necessary if you're going to be restoring or uploading a save.
+* Backup - backs up the save currently in SRAM to the RP2040 flash. This is stored on your Floopy Drive, not your computer. It looks at the game currently in Flash to decide which file to save it as, so backup your save while it still corresponds to the game on your cart (e.g. before flashing a new game).
+* Restore - if it can find a backed up save for the current game, loads it from RP2040 flash. Otherwise, initializes the SRAM for use with the current game (only clearing the size used by the game, otherwise use Erase to ensure every byte is initialized).
+
+### Other
+* Personalize this device - add your name to personalize your Floopy Drive just like PC Collection! You'll see the vanity device name the next time you plug it in.
 
 ## Manual Operation
 
