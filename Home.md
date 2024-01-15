@@ -16,9 +16,7 @@ Plug the Floopy Drive into a free port on your computer. If Chrome or Edge is ru
 
 Tapping this will navigate you to the web interface at [f.loopy.land](https://f.loopy.land). 
 
-Tap the "Connect" button on the page.
-
-You'll get a browser dialog letting you choose which device to pair to:
+Tap the "Connect" button on the page. You'll get a browser dialog letting you choose which device to pair to:
 
 <img src="https://github.com/partlyhuman/loopycart/blob/9e9628893dd13fb86f71c07a373341a271921f77/docs/wants-to-connect.png" width="300">
 
@@ -32,6 +30,13 @@ Chrome or Edge will remember your pairing, so in the future, all you have to do 
 
 It should be perfectly safe to pull out the USB after you are done using the Floopy Drive. As long as it's idle, you don't have to close the browser window or hit the disconnect button, but you certainly can.
 
+## Troubleshooting
+
+If there are issues connecting, the site will give you suggested next steps. Some are repeated here:
+
+* You must flash the Floopy Drive while it is not inserted in a Loopy. When it's inserted, it goes into serial (developer) mode.
+* A browser with WebUSB support is needed. However, you're not limited to Chrome: there are good alternatives based on the Chromium core that don't include anything from Google, for example [Ungoogled Chromium](https://github.com/ungoogled-software/ungoogled-chromium), and there are portable versions that won't pollute your system like [chrlauncher](https://github.com/henrypp/chrlauncher) and [others](https://portableapps.com/apps/internet).
+* Ensure permissions are granted: in Site Settings (usually an icon to the left of the URL that combines security and permissions) make sure "USB Devices" is set to "Ask".
 
 # Using the Floopy Drive
 
@@ -41,7 +46,7 @@ Saves are automatically backed up whenever you plug in the drive. When you switc
 
 ## ROMS
 
-The preferred ROM set for the Floopy Drive is called "CASIO LOOPY ROMS COMPLETE SET [verified 2023]". These are all confirmed working with the Floopy Drive.
+The Floopy Drive is built around, thoroughly tested on, and verified to work with the ROM set "CASIO LOOPY ROMS COMPLETE SET [verified 2023]" uploaded to archive.org.
 
 ⚠️ **NOTE** ROMs in big-endian are expected by the Floopy Drive, however, if you use a little-endian ROM, we will try to detect this and swap the bytes for you transparently. That said, ROM sets other than the verified one above may be incomplete or have bad dumps (we've seen this with Little Romance). ⚠️ 
 
