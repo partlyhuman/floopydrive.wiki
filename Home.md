@@ -128,3 +128,7 @@ Say you want to change the game on your Floopy Drive from OldGame to NewGame. Th
 1. SRAM / Restore — restores the NewGame save you had previously, or, if you've never played NewGame, initializes SRAM
 
 This is similar to the steps done by the simple flashing mode.
+
+# Help
+
+If you have any questions or need help, I suggest using the [Forums](https://github.com/partlyhuman/loopycart/discussions) here, or find me @partlyhuman.
