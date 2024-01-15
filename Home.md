@@ -131,4 +131,4 @@ This is similar to the steps done by the simple flashing mode.
 
 # Help
 
-If you have any questions or need help, I suggest using the [Forums](https://github.com/partlyhuman/loopycart/discussions) here, or find me @partlyhuman.
+If you have any questions or need help, I suggest using the [Help Forum](https://github.com/partlyhuman/loopycart/discussions/categories/help) here, or find me @partlyhuman.
