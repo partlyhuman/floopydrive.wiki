@@ -22,13 +22,10 @@ Tap the "Connect" button on the page. You'll get a browser dialog letting you ch
 
 Select the "Floopy Drive" and tap "Connect." Your Floopy Drive is now paired and ready to go!
 
-## After Initial Pairing
-
-Chrome or Edge will remember your pairing, so in the future, all you have to do is plug in the Floopy Drive and tap the "Floopy Drive detected" notification.
-
-## Disconnecting
-
-It should be perfectly safe to pull out the USB after you are done using the Floopy Drive. As long as it's idle, you don't have to close the browser window or hit the disconnect button, but you certainly can.
+| 💁‍♂️ TIPS |
+|:---|
+| The browser will remember your pairing, so next time, all you have to do is plug in the Floopy Drive and tap the "Floopy Drive detected" notification! |
+| When the flasher tells you it's done and safe to remove your Floopy Drive, it's perfectly safe to yank out the USB cable. You don't have to press disconnect or close the window, but you certainly can. |
 
 ## Troubleshooting
 
@@ -44,11 +41,17 @@ On the Floopy Drive page, just drag a Loopy ROM into the indicated area and it'l
 
 Saves are automatically backed up whenever you plug in the drive. When you switch back to a game you were playing before, your old save will be there waiting for you.
 
+| 💁‍♂️ TIP |
+|:---|
+| You can also tap and select a file if you prefer that to drag-n-drop! |
+
 ## ROMS
 
 The Floopy Drive is built around, thoroughly tested on, and verified to work with the ROM set "CASIO LOOPY ROMS COMPLETE SET [verified 2023]" uploaded to archive.org.
 
-⚠️ **NOTE** ROMs in big-endian are expected by the Floopy Drive, however, if you use a little-endian ROM, we will try to detect this and swap the bytes for you transparently. That said, ROM sets other than the verified one above may be incomplete or have bad dumps (we've seen this with Little Romance). ⚠️ 
+| ⚠️ NOTE |
+|:---|
+| ROMs in big-endian are expected by the Floopy Drive, however, if you use a little-endian ROM, we will try to detect this and swap the bytes for you transparently. That said, ROM sets other than the verified one above may be incomplete or have bad dumps (we've seen this with Little Romance). |
 
 ## Saves
 
