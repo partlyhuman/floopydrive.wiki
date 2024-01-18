@@ -11,8 +11,8 @@ You'll need:
 
 Plug the Floopy Drive into a free port on your computer. If Chrome or Edge is running, you should get a notification that says "Floopy Drive detected." 
 
-<img src="https://github.com/partlyhuman/loopycart/blob/9e9628893dd13fb86f71c07a373341a271921f77/docs/notification.png" width="350"><br>
-<img src="https://github.com/partlyhuman/loopycart/blob/9e9628893dd13fb86f71c07a373341a271921f77/docs/notification-edge.png" width="300">
+<img src="https://raw.githubusercontent.com/partlyhuman/loopycart/main/docs/notification.png" width="400"><br>
+<img src="https://raw.githubusercontent.com/partlyhuman/loopycart/main/docs/notification-edge.png" width="400">
 
 Tapping this will navigate you to the web interface at [f.loopy.land](https://f.loopy.land). 
 
