@@ -32,7 +32,7 @@ Select the "Floopy Drive" and tap "Connect." Your Floopy Drive is now paired and
 If there are issues connecting, the site will give you suggested next steps. Some are repeated here:
 
 * You must flash the Floopy Drive while it is not inserted in a Loopy. When it's inserted, it goes into serial (developer) mode.
-* A browser with WebUSB support is needed. However, you're not limited to Chrome: there are good alternatives based on the Chromium core that don't include anything from Google, for example [Ungoogled Chromium](https://github.com/ungoogled-software/ungoogled-chromium), and there are portable versions that won't pollute your system like [chrlauncher](https://github.com/henrypp/chrlauncher) and [others](https://portableapps.com/apps/internet).
+* A browser with WebUSB support is needed. However, you're not limited to Chrome: there are good alternatives based on WebKit that don't include anything from Google, for example [Ungoogled Chromium](https://github.com/ungoogled-software/ungoogled-chromium), and there are portable versions that won't pollute your system like [chrlauncher](https://github.com/henrypp/chrlauncher) and [others](https://portableapps.com/apps/internet).
 * Ensure permissions are granted: in Site Settings (usually an icon to the left of the URL that combines security and permissions) make sure "USB Devices" is set to "Ask".
 
 # Using the Floopy Drive
