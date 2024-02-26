@@ -43,6 +43,7 @@ On Linux, if you get an "access denied" message, you may need to setup a [`udev`
 2. Create a rule in `/etc/udev/rules.d/` named `99-floopy.rules`, or you can modify this number to change its priority. You will likely need superuser/root permissions to add this rule.
 ```
 SUBSYSTEM=="usb", ATTR{idVendor}=="239a", ATTR{idProduct}=="f100", GROUP="plugdev"
+SUBSYSTEM=="usb", ATTR{idVendor}=="239a", ATTR{idProduct}=="f10d", GROUP="plugdev"
 ```
 3. Ensure the rules are reloaded with `udevadm control --reload`
 4. Relaunch your browser, and re-plug the Floopy drive
