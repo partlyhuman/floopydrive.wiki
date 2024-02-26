@@ -35,6 +35,20 @@ If there are issues connecting, the site will give you suggested next steps. Som
 * A browser with WebUSB support is needed. However, you're not limited to Chrome: there are good alternatives based on WebKit that don't include anything from Google, for example [Ungoogled Chromium](https://github.com/ungoogled-software/ungoogled-chromium), and there are portable versions that won't pollute your system like [chrlauncher](https://github.com/henrypp/chrlauncher) and [others](https://portableapps.com/apps/internet).
 * Ensure permissions are granted: in Site Settings (usually an icon to the left of the URL that combines security and permissions) make sure "USB Devices" is set to "Ask".
 
+### Linux access control
+
+On Linux, if you get an "access denied" message, you may need to setup a [`udev` rule](https://www.reactivated.net/writing_udev_rules.html) to allow user-level access to the USB device.
+
+1. Ensure you're a member of the `plugdev` group: it should appear in the output of `groups`.
+2. Create a rule in `/etc/udev/rules.d/` named `99-floopy.rules`, or you can modify this number to change its priority.
+```
+SUBSYSTEM=="usb", ATTR{idVendor}=="239a", ATTR{idProduct}=="f100", GROUP="plugdev"
+```
+3. Ensure the rules are reloaded with `udevadm control --reload`
+4. Relaunch your browser, and re-plug the Floopy drive
+
+If you're not a member of `plugdev` you can substitute another group you're a member of, presuming your user account is used to launch the browser.
+
 # Using the Floopy Drive
 
 On the Floopy Drive page, just drag a Loopy ROM into the indicated area and it'll flash the game.
