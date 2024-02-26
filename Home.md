@@ -40,7 +40,7 @@ If there are issues connecting, the site will give you suggested next steps. Som
 On Linux, if you get an "access denied" message, you may need to setup a [`udev` rule](https://www.reactivated.net/writing_udev_rules.html) to allow user-level access to the USB device.
 
 1. Ensure you're a member of the `plugdev` group: it should appear in the output of `groups`.
-2. Create a rule in `/etc/udev/rules.d/` named `99-floopy.rules`, or you can modify this number to change its priority.
+2. Create a rule in `/etc/udev/rules.d/` named `99-floopy.rules`, or you can modify this number to change its priority. You will likely need superuser/root permissions to add this rule.
 ```
 SUBSYSTEM=="usb", ATTR{idVendor}=="239a", ATTR{idProduct}=="f100", GROUP="plugdev"
 ```
