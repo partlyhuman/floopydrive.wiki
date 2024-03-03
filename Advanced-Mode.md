@@ -1,6 +1,3 @@
-
-# Advanced Mode
-
 An advanced mode is available on the Floopy Land flasher. Click "Advanced" to reveal this interface.
 
 ## Background
