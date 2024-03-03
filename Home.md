@@ -7,7 +7,8 @@ You'll need:
 * Floopy Drive
 * A computer with a USB port
 * A USB-C cable (C-to-C or A-to-C, whatever works with your computer)
-* Chrome, Chromium, Edge, Opera or another browser that [supports WebUSB](https://caniuse.com/webusb)
+* A web browser that [supports WebUSB](https://caniuse.com/webusb)
+  * Chrome, Chromium, Edge, and Opera, on MacOS, Windows, and Linux, are all verified to work with Floopy Drive
 
 Plug the Floopy Drive into a free port on your computer. If Chrome or Edge is running, you should get a notification that says "Floopy Drive detected." 
 
