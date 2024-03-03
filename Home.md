@@ -27,16 +27,7 @@ Select the "Floopy Drive" and tap "Connect." Your Floopy Drive is now paired and
 | The browser will remember your pairing, so next time, all you have to do is plug in the Floopy Drive and tap the "Floopy Drive detected" notification! |
 | When the flasher tells you it's done and safe to remove your Floopy Drive, it's perfectly safe to yank out the USB cable. You don't have to press disconnect or close the window, but you certainly can. |
 
-## Troubleshooting
-
-If there are issues connecting, the site will give you suggested next steps. Some are repeated here:
-
-* In the vein of "have you tried turning it off and on again," unplugging the Floopy Drive from power, closing f.loopy.land, and then plugging it back in is a good first step.
-* You must flash the Floopy Drive while it is not inserted in a Loopy. When it's inserted, it goes into serial (developer) mode.
-* A browser with WebUSB support is needed. However, you're not limited to Chrome: there are good alternatives based on WebKit that don't include anything from Google, for example [Ungoogled Chromium](https://github.com/ungoogled-software/ungoogled-chromium), and there are portable versions that won't pollute your system like [chrlauncher](https://github.com/henrypp/chrlauncher) and [others](https://portableapps.com/apps/internet).
-* Ensure permissions are granted: in Site Settings (usually an icon to the left of the URL that combines security and permissions) make sure "USB Devices" is set to "Ask".
-
-### Linux access control
+## Linux USB access control
 
 On Linux, if you get an "access denied" message, you may need to setup a [`udev` rule](https://www.reactivated.net/writing_udev_rules.html) to allow user-level access to the USB device.
 
@@ -50,6 +41,16 @@ SUBSYSTEM=="usb", ATTR{idVendor}=="239a", ATTR{idProduct}=="f10d", GROUP="plugde
 4. Relaunch your browser, and re-plug the Floopy drive
 
 If you're not a member of `plugdev` you can substitute another group you're a member of, presuming your user account is used to launch the browser.
+
+## Troubleshooting
+
+If there are issues connecting, the site will give you suggested next steps. Some are repeated here:
+
+* In the vein of "have you tried turning it off and on again," unplugging the Floopy Drive from power, closing f.loopy.land, and then plugging it back in is a good first step.
+* You must flash the Floopy Drive while it is not inserted in a Loopy. When it's inserted, it goes into serial (developer) mode.
+* A browser with WebUSB support is needed. However, you're not limited to Chrome: there are good alternatives based on WebKit that don't include anything from Google, for example [Ungoogled Chromium](https://github.com/ungoogled-software/ungoogled-chromium), and there are portable versions that won't pollute your system like [chrlauncher](https://github.com/henrypp/chrlauncher) and [others](https://portableapps.com/apps/internet).
+* Ensure permissions are granted: in Site Settings (usually an icon to the left of the URL that combines security and permissions) make sure "USB Devices" is set to "Ask".
+
 
 # Using the Floopy Drive
 
