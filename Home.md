@@ -27,6 +27,8 @@ Select the "Floopy Drive" and tap "Connect." Your Floopy Drive is now paired and
 | The browser will remember your pairing, so next time, all you have to do is plug in the Floopy Drive and tap the "Floopy Drive detected" notification! |
 | When the flasher tells you it's done and safe to remove your Floopy Drive, it's perfectly safe to yank out the USB cable. You don't have to press disconnect or close the window, but you certainly can. |
 
+No issues getting started? Skip to [Using the Floopy Drive](#using-the-floopy-drive)
+
 ## Linux USB access control
 
 On Linux, if you get an "access denied" message, you may need to setup a [`udev` rule](https://www.reactivated.net/writing_udev_rules.html) to allow user-level access to the USB device.
