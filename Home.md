@@ -5,7 +5,7 @@ Unlike many flash carts, the Floopy Drive doesn't have an SD card or a menu that
 You'll need:
 
 * Floopy Drive
-* A computer with a USB port
+* A computer with a free USB port
 * A USB-C cable (C-to-C or A-to-C, whatever works with your computer)
 * A web browser that [supports WebUSB](https://caniuse.com/webusb): Chrome, Chromium, Edge, and Opera, on MacOS, Windows, and Linux are verified
 
