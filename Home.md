@@ -66,7 +66,7 @@ Saves are automatically backed up whenever you plug in the drive. When you switc
 
 ## ROMS
 
-The Floopy Drive is built around, thoroughly tested on, and verified to work with the ROM set "CASIO LOOPY ROMS COMPLETE SET [verified 2023]" uploaded to archive.org.
+The Floopy Drive is built around, thoroughly tested on, and verified to work with the ROM set "CASIO LOOPY ROMS COMPLETE SET [verified 2023]" uploaded to archive.org. All ROMs in this complete set work with the Floopy Drive, though the Magical Shop ROM is meant to run on the specialized Magical Shop hardware, and Wanwan has a custom expansion audio chip that the Floopy Drive won't reproduce (you won't hear the dog barking).
 
 | ⚠️ NOTE |
 |:---|
@@ -74,7 +74,7 @@ The Floopy Drive is built around, thoroughly tested on, and verified to work wit
 
 ## Saves
 
-You can use the Advanced section of f.loopy.land to import and export saves to your Floopy Drive. Saves are tested to be compatible with [Loopy My Seal Emulator](https://github.com/PSI-Rockin/LoopyMSE) and MAME since 0.260. 
+You can use the Advanced section of f.loopy.land to import and export saves to your Floopy Drive. Saves are tested to be compatible with [Loopy My Seal Emulator](https://github.com/PSI-Rockin/LoopyMSE) and MAME. 
 
 ## Replacing the Battery
 
