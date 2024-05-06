@@ -103,6 +103,13 @@ f.loopy.land will alert you if a newer version of firmware is available. To upgr
 * This requires some manual dexterity and two hands. For an alternative that requires no tool (other than screwdriver) and one hand: open the Floopy Drive, plug it in normally, hold down the BOOT button while pressing the neighbouring RESET button.
 * If you don't see the "RPI-RP2" drive appear, unplug your drive and try again.
 
+# Care for your Floopy Drive
+
+If you purchased a Floopy Drive, keep these care notes in mind!
+
+* Do not use soap, alcohol, or kind of solvent or cleaner, or even water on the label! It's printed, and it will smear. Wipe with a clean, dry microfiber cloth.
+* Sustained bright light may cause the label to fade, and intense heat can cause the shell to deform. Please keep it out of direct sunlight if possible.
+
 # Help
 
 If you have any questions or need help, I suggest using the [Help Forum](https://github.com/partlyhuman/loopycart/discussions/categories/help) here, or find me @partlyhuman.
