@@ -74,7 +74,7 @@ The Floopy Drive is built around, thoroughly tested on, and verified to work wit
 
 ## Saves
 
-You can use the Advanced section of f.loopy.land to import and export saves to your Floopy Drive. Saves are tested to be compatible with [Loopy My Seal Emulator](https://github.com/PSI-Rockin/LoopyMSE) and MAME. 
+You can use the [Advanced mode](Advanced-Mode/) of f.loopy.land to import and export saves to your Floopy Drive. Saves are tested to be compatible with [Loopy My Seal Emulator](https://github.com/PSI-Rockin/LoopyMSE) and MAME. 
 
 ## Replacing the Battery
 
