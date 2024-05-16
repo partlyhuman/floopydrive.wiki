@@ -86,7 +86,9 @@ Now connect to the Floopy Drive, and use the Advanced menu to "SRAM > Restore". 
 
 # Updating Firmware
 
-f.loopy.land will alert you if a newer version of firmware is available. To upgrade:
+f.loopy.land will alert you if a newer version of firmware is available. If you don't see a "New firmware available!" message, no need, you're on the latest!
+
+To upgrade:
 
 * Grab the latest firmware by tapping the link ([pico.ino.uf2](https://github.com/partlyhuman/loopycart/raw/main/flash-programmer/pico/build/rp2040.rp2040.waveshare_rp2040_zero/pico.ino.uf2))
 
