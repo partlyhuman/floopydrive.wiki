@@ -27,42 +27,53 @@ Select the "Floopy Drive" and tap "Connect." Your Floopy Drive is now paired and
 | The browser will remember your pairing, so next time, all you have to do is plug in the Floopy Drive and tap the "Floopy Drive detected" notification! |
 | When the flasher tells you it's done and safe to remove your Floopy Drive, it's perfectly safe to yank out the USB cable. You don't have to press disconnect or close the window, but you certainly can. |
 
-No issues getting started? Skip to [Using the Floopy Drive](#using-the-floopy-drive)
+## Troubleshooting
 
-## Linux USB access control
+<details>
+<summary>On Linux, if you get an "access denied" message...</summary>
 
-On Linux, if you get an "access denied" message, you may need to setup a [`udev` rule](https://www.reactivated.net/writing_udev_rules.html) to allow user-level access to the USB device.
+You may need to setup a [`udev` rule](https://www.reactivated.net/writing_udev_rules.html) to allow user-level access to the USB device.
 
 1. Ensure you're a member of the `plugdev` group: it should appear in the output of `groups`.
 2. Create a rule in `/etc/udev/rules.d/` named `99-floopy.rules`, or you can modify this number to change its priority. You will likely need superuser/root permissions to add this rule.
+
 ```
 SUBSYSTEM=="usb", ATTR{idVendor}=="239a", ATTR{idProduct}=="f100", GROUP="plugdev"
 SUBSYSTEM=="usb", ATTR{idVendor}=="239a", ATTR{idProduct}=="f10d", GROUP="plugdev"
 ```
+
 3. Ensure the rules are reloaded with `udevadm control --reload`
 4. Relaunch your browser, and re-plug the Floopy drive
 
 If you're not a member of `plugdev` you can substitute another group you're a member of, presuming your user account is used to launch the browser.
+</details>
 
-## Troubleshooting
+<details>
+<summary>Don't make me use Chrome...</summary>
 
-If there are issues connecting, the site will give you suggested next steps. Some are repeated here:
+A browser with WebUSB support is needed. Chrome, Chromium, Edge, and Opera, on MacOS, Windows, and Linux are all tested and verified by myself and users. There are good alternatives based on WebKit that don't include garbage from Google, for example [Ungoogled Chromium](https://github.com/ungoogled-software/ungoogled-chromium). If you don't want a system-wide install, and there are portable versions that won't pollute your system like [chrlauncher](https://github.com/henrypp/chrlauncher) and [others](https://portableapps.com/apps/internet).
 
-* In the vein of "have you tried turning it off and on again," unplugging the Floopy Drive from power, closing f.loopy.land, and then plugging it back in is a good first step.
-* You must flash the Floopy Drive while it is not inserted in a Loopy. When it's inserted, it goes into serial (developer) mode.
-* A browser with WebUSB support is needed. However, you're not limited to Chrome: there are good alternatives based on WebKit that don't include anything from Google, for example [Ungoogled Chromium](https://github.com/ungoogled-software/ungoogled-chromium), and there are portable versions that won't pollute your system like [chrlauncher](https://github.com/henrypp/chrlauncher) and [others](https://portableapps.com/apps/internet).
-* Ensure permissions are granted: in Site Settings (usually an icon to the left of the URL that combines security and permissions) make sure "USB Devices" is set to "Ask".
+</details>
 
+<details>
+<summary>Other things to check...</summary>
+
+* If you run into any problems, first try unplugging the Floopy Drive from USB, closing f.loopy.land, and then plugging it back in.
+* You must remove the Floopy Drive from the Loopy to flash it. When it's inserted, it goes into serial (developer) mode.
+* Ensure WebUSB permissions are granted: in Site Settings (usually an icon to the left of the URL that combines security and permissions) make sure "USB Devices" is set to "Ask".
+* If you're still experiencing problems, please reach out via the [Help Forum](https://github.com/partlyhuman/loopycart/discussions/categories/help) here, or find me @partlyhuman.
+
+</details>
 
 # Using the Floopy Drive
 
 On the Floopy Drive page, just drag a Loopy ROM into the indicated area and it'll flash the game.
 
-Saves are automatically backed up whenever you plug in the drive. When you switch back to a game you were playing before, your old save will be there waiting for you.
+Saves are automatically backed up whenever you change games. When you switch back to a game you were playing before, your old save will be there waiting for you.
 
 | 💁‍♂️ TIP |
 |:---|
-| You can also tap and select a file if you prefer that to drag-n-drop! |
+| You can also click and select a file if you prefer that to drag-n-drop! |
 
 ## ROMS
 
@@ -86,7 +97,7 @@ Now connect to the Floopy Drive, and use the Advanced menu to "SRAM > Restore". 
 
 # Updating Firmware
 
-f.loopy.land will alert you if a newer version of firmware is available. If you don't see a "New firmware available!" message, no need, you're on the latest!
+f.loopy.land will alert you if a newer version of firmware is available. If you don't see a "New firmware available!" message, you're on the latest, there's no need to do the below!
 
 To upgrade:
 
