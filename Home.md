@@ -82,10 +82,12 @@ The Floopy Drive is built around, thoroughly tested on, and verified to work wit
 | ⚠️ NOTE |
 |:---|
 | ROMs in big-endian are expected by the Floopy Drive, however, if you use a little-endian ROM, we will try to detect this and swap the bytes for you transparently. That said, ROM sets other than the verified one above may be incomplete or have bad dumps (we've seen this with Little Romance). |
+| The MAME Software List for Loopy is in little-endian and sometimes split into multiple dumps, so it can be reassembled to work with Floopy Drive, but it's generally easier to use a known working set. |
+| You can legally use your own games (and saves!) by dumping them using the [Open Source Cartridge Reader](https://github.com/sanni/cartreader) and a [Loopy Adapter](https://github.com/partlyhuman/cartreader/tree/loopy-adapter-makeshift/hardware/loopy_adapter/loopy_adapter_makeshift). |
 
 ## Saves
 
-You can use the [Advanced mode](Advanced-Mode/) of f.loopy.land to import and export saves to your Floopy Drive. Saves are tested to be compatible with [Loopy My Seal Emulator](https://github.com/PSI-Rockin/LoopyMSE) and MAME. 
+You can use the [Advanced mode](Advanced-Mode/) of f.loopy.land to import and export saves to your Floopy Drive. Saves are tested to be compatible with [Loopy My Seal Emulator](https://github.com/PSI-Rockin/LoopyMSE) and MAME (uses `.nv` extension instead of `.sav`, but same data, just rename it).
 
 ## Replacing the Battery
 
