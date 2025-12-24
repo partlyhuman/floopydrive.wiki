@@ -75,6 +75,13 @@ Saves are automatically backed up whenever you change games. When you switch bac
 |:---|
 | You can also click and select a file if you prefer that to drag-n-drop! |
 
+## Troubleshooting
+
+<details>
+<summary>Errors flashing your Floopy Drive</summary>
+Please try a different USB cable! In our testing, we've seen one cable work perfectly while another seemingly-working one cause errors. Even if the cable seems to work with some accessories, please do try another one first.
+</details>
+
 ## ROMS
 
 The Floopy Drive is built around, thoroughly tested on, and verified to work with the ROM set "CASIO LOOPY ROMS COMPLETE SET [verified 2023]" uploaded to archive.org. All ROMs in this complete set work with the Floopy Drive, though the Magical Shop ROM is meant to run on the specialized Magical Shop hardware, and Wanwan has a custom expansion audio chip that the Floopy Drive won't reproduce (you won't hear the dog barking).
