@@ -7,9 +7,9 @@ You'll need:
 * Your Floopy Drive
 * A computer with a free USB port
 * A USB-C cable
-* A web browser that [supports WebUSB](https://caniuse.com/webusb): Chrome, Chromium, Edge, and Opera, on MacOS, Windows, and Linux are verified
+* A web browser that [supports WebUSB](https://caniuse.com/webusb): Chrome, Chromium, Edge, Opera, and Brave, on MacOS, Windows, and Linux are verified
 
-Plug the Floopy Drive into a free port on your computer. If Chrome or Edge is running, you should get a notification that says "Floopy Drive detected." 
+Plug the Floopy Drive into a free port on your computer. If one of the above browsers are running, you should get a notification that says "Floopy Drive detected." 
 
 <img src="https://raw.githubusercontent.com/partlyhuman/loopycart/main/docs/notification.png" width="400"><br>
 <img src="https://raw.githubusercontent.com/partlyhuman/loopycart/main/docs/notification-edge.png" width="400">
@@ -59,6 +59,7 @@ A browser with WebUSB support is needed. Chrome, Chromium, Edge, and Opera, on M
 <summary>Other things to check...</summary>
 
 * If you run into any problems, first try unplugging the Floopy Drive from USB, closing f.loopy.land, and then plugging it back in.
+* If you experience issues, try a different USB cable: some cables carry power and not data, and cheap or failing cables can cause problems, even if they look fine from the outside!
 * You must remove the Floopy Drive from the Loopy to flash it. When it's inserted, it goes into serial (developer) mode.
 * Ensure WebUSB permissions are granted: in Site Settings (usually an icon to the left of the URL that combines security and permissions) make sure "USB Devices" is set to "Ask".
 * If you're still experiencing problems, please reach out via the [Help Forum](https://github.com/partlyhuman/loopycart/discussions/categories/help) here, or find me @partlyhuman.
