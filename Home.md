@@ -111,7 +111,7 @@ f.loopy.land will alert you if a newer version of firmware is available. If you 
 
 To upgrade:
 
-* Grab the latest firmware by tapping the link ([pico.ino.uf2](https://github.com/partlyhuman/loopycart/raw/main/flash-programmer/pico/build/rp2040.rp2040.waveshare_rp2040_zero/pico.ino.uf2))
+* Grab the latest firmware from the [Releases page](https://github.com/partlyhuman/floopydrive/releases)
 
 * With the Floopy Drive unplugged, insert a pin/paperclip into the hole in the rear of the cart. You should feel a tactile button depress with a click.
 * Plug the Floopy Drive in while continuing to hold this button down.
